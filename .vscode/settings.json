@@ -1,0 +1,6 @@
+{
+    "editor.accessibilitySupport": "on",
+    "workbench.settings.useSplitJSON": false,
+    "editor.autoIndentOnPasteWithinString": false,
+    "editor.autoIndentOnPaste": true
+}
